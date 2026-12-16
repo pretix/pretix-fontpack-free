@@ -55,6 +55,28 @@ def fontpack_free(sender, **kwargs):
                 "woff": BASEPATH + "/DroidSerif-BoldItalic-webfont.woff",
             },
         },
+        "Lato": {
+            "regular": {
+                "truetype": BASEPATH + "/Lato-Regular.ttf",
+                "woff": BASEPATH + "/Lato-Regular.woff",
+                "woff2": BASEPATH + "/Lato-Regular.woff2",
+            },
+            "bold": {
+                "truetype": BASEPATH + "/Lato-Bold.ttf",
+                "woff": BASEPATH + "/Lato-Bold.woff",
+                "woff2": BASEPATH + "/Lato-Bold.woff2",
+            },
+            "italic": {
+                "truetype": BASEPATH + "/Lato-Italic.ttf",
+                "woff": BASEPATH + "/Lato-Italic.woff",
+                "woff2": BASEPATH + "/Lato-Italic.woff2",
+            },
+            "bolditalic": {
+                "truetype": BASEPATH + "/Lato-BoldItalic.ttf",
+                "woff": BASEPATH + "/Lato-BoldItalic.woff",
+                "woff2": BASEPATH + "/Lato-BoldItalic.woff2",
+            },
+        },
         "Titillium Upright": {
             "pdf_only": True,  # does not have italic scripts and doesn't look good as a full-page font
             "regular": {

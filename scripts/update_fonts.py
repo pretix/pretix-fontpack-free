@@ -20,7 +20,6 @@ FONTS = [
     Font(family_name="Roboto", display_name="Roboto"),
     Font(family_name="Roboto Condensed", display_name="Roboto Condensed"),
     Font(family_name="Fira Sans", display_name="Fira Sans"),
-    Font(family_name="Lato", display_name="Lato"),
     Font(family_name="Oswald", display_name="Oswald"),
     Font(family_name="Montserrat", display_name="Montserrat"),
     Font(family_name="Vollkorn", display_name="Vollkorn"),
